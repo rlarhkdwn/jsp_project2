@@ -1,0 +1,129 @@
+@charset "UTF-8";
+
+body{
+	margin: 0;
+}
+
+#top{
+	background-color: rgb(227, 227, 227);
+	height: 40px;
+	padding: 5px;
+	box-sizing: border-box;
+}
+
+#top .dropdown{
+	position: relative;
+	display: inline-block;
+}
+
+#top .topBtn{
+	width: 100px;
+	height: 30px;
+	box-sizing: border-box;
+	margin-right: 5px;
+}
+
+#top #loadList{
+	position: absolute;
+    top: 40px; /* 버튼 아래에 표시 */
+    left: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 120px;
+    display: none;           /* 처음에는 숨김 */
+    flex-direction: column;  /* 세로 정렬 */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    z-index: 9999;
+}
+
+#top #loadList p{
+	margin: 0;
+	padding: 3px 7px 3px;
+}
+
+#top #loadList p:hover{
+	background-color: rgb(229, 229, 229);
+}
+
+#body{
+	position: relative;
+	width: 100%;
+	height: calc(100vh - 40px);
+}
+
+#left-bar-container{
+	width: 300px;
+	border-right: 5px solid rgb(227, 227, 227);
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+}
+
+#left-bar-container .layer svg{
+	transform: translate(0, 3px);
+}
+
+#left-bar-container .layer span{
+	padding-left: 2px;
+}
+
+#contextMenu {
+    position: absolute;
+    display: none;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 0;
+    border-radius: 6px;
+    width: 140px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+#contextMenu .menu-item {
+    padding: 2px 2px;
+    margin: 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#contextMenu .menu-item:hover {
+    background: #f3f3f3;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 280px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    box-sizing: border-box;
+}
+
+.modal-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    box-sizing: border-box; 
+}
