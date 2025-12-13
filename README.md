@@ -38,3 +38,5 @@ CREATE TABLE nodes (
 <img width="1919" height="943" alt="Image" src="https://github.com/user-attachments/assets/79ee809f-08eb-49b1-8cdd-75235bc21772" />
 
 <img width="1919" height="1030" alt="Image" src="https://github.com/user-attachments/assets/93379036-2c81-4dfc-9504-a1228e1767a9" />
+
+<img width="713" height="385" alt="Image" src="https://github.com/user-attachments/assets/6df0f625-0d9a-4d92-80ad-753350b55733" />
