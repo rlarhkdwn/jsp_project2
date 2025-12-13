@@ -35,13 +35,12 @@ CREATE TABLE nodes (
 ## 이미지
 루트 불러오기
 <img width="1919" height="945" alt="Image" src="https://github.com/user-attachments/assets/35204ae4-d1e8-4c21-a75c-61e83873e595" />
+폴더 클릭해서 하위 폴더/파일 불러오기
 <img width="1919" height="943" alt="Image" src="https://github.com/user-attachments/assets/79ee809f-08eb-49b1-8cdd-75235bc21772" />
 우클릭 메뉴
 <img width="1919" height="945" alt="Image" src="https://github.com/user-attachments/assets/7b27c2c6-c087-41c1-bac4-4cb5291a8240" />
-새 파일 생성
-<img width="1919" height="944" alt="Image" src="https://github.com/user-attachments/assets/5837969f-1432-47c4-bcc1-b422ce595b18" />
-
+새 파일 생성(txt만 정상적으로 읽기 쓰기 가능)
+<img width="1919" height="946" alt="Image" src="https://github.com/user-attachments/assets/2401ac08-0b3a-4729-8eef-e96400f9cbd5" />
+<img width="1919" height="949" alt="Image" src="https://github.com/user-attachments/assets/6ad21868-e3cb-4191-9bf1-4a3001ccc939" />
 실제 파일 저장
-<img width="1919" height="1030" alt="Image" src="https://github.com/user-attachments/assets/93379036-2c81-4dfc-9504-a1228e1767a9" />
 DB 테이블
-<img width="713" height="385" alt="Image" src="https://github.com/user-attachments/assets/6df0f625-0d9a-4d92-80ad-753350b55733" />
