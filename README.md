@@ -31,3 +31,10 @@ CREATE TABLE nodes (
     FOREIGN KEY (parent_id) REFERENCES nodes(id)
         ON DELETE CASCADE
 );
+
+## 이미지
+<img width="1919" height="945" alt="Image" src="https://github.com/user-attachments/assets/35204ae4-d1e8-4c21-a75c-61e83873e595" />
+
+<img width="1919" height="943" alt="Image" src="https://github.com/user-attachments/assets/79ee809f-08eb-49b1-8cdd-75235bc21772" />
+
+<img width="1919" height="1030" alt="Image" src="https://github.com/user-attachments/assets/93379036-2c81-4dfc-9504-a1228e1767a9" />
