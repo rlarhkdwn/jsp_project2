@@ -43,4 +43,6 @@ CREATE TABLE nodes (
 <img width="1919" height="946" alt="Image" src="https://github.com/user-attachments/assets/2401ac08-0b3a-4729-8eef-e96400f9cbd5" />
 <img width="1919" height="949" alt="Image" src="https://github.com/user-attachments/assets/6ad21868-e3cb-4191-9bf1-4a3001ccc939" />
 실제 파일 저장
+<img width="1919" height="1028" alt="Image" src="https://github.com/user-attachments/assets/a2ba1b69-3821-4ed2-a563-8cc5da8cea1b" />
 DB 테이블
+<img width="723" height="399" alt="Image" src="https://github.com/user-attachments/assets/0340aae6-474b-4656-94c7-f33a2bd51006" />
