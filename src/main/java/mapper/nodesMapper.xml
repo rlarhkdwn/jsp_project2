@@ -4,11 +4,46 @@
   "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
 <mapper namespace="nodesMapper">
+	<select id="loadAll" resultType="domain.Nodes">
+		WITH RECURSIVE tree AS (
+		    SELECT *
+		    FROM nodes
+		    WHERE id = #{rootId}
+		
+		    UNION ALL
+		
+		    SELECT n.*
+		    FROM nodes n
+		    INNER JOIN tree t ON n.parent_id = t.id
+		)
+		SELECT * FROM tree;
+	</select>
+	
 	<select id="loadRoot" resultType="domain.Nodes">
 		SELECT * FROM nodes WHERE parent_id IS NULL AND type="folder"
 	</select>
 	
-	<select id="loadNodes" parameterType="int" resultType="domain.Nodes">
-		SELECT * FROM nodes WHERE parent_id=#{parentId}
+	<select id="getParentNode" resultType="domain.Nodes">
+		SELECT * FROM nodes WHERE id = (SELECT parent_id FROM nodes WHERE id=#{id})
 	</select>
+	
+	<select id="loadFile" resultType="domain.Nodes">
+		SELECT * FROM nodes WHERE id=#{id}
+	</select>
+	
+	<insert id="insertFolder" parameterType="domain.Nodes">
+		INSERT INTO nodes(parent_id, name, type) VALUES(#{parentId}, #{name}, #{type})
+	</insert>
+	
+	<insert id="insertFile" parameterType="domain.Nodes">
+		INSERT INTO nodes(parent_id, name, type, file_type) VALUES(#{parentId}, #{name}, #{type}, #{fileType})
+	</insert>
+	
+	<insert id="makeRoot" useGeneratedKeys="true" keyProperty="id">
+		INSERT INTO nodes(name, type) VALUES(#{name}, #{type})
+	</insert>
+	
+	<delete id="removeNode" parameterType="int">
+		DELETE FROM nodes WHERE id=#{id}
+	</delete>
 </mapper>

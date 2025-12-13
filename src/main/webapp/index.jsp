@@ -17,27 +17,36 @@
 		<button id="saveBtn" class="topBtn">저장</button>
 	</div>
 	
+	<div id="newRootModal" class="modal">
+    	<div class="modal-content">
+	        <h3 id="newRootModalTitle">새 폴더 만들기</h3>
+	        <input type="text" id="newRootName" placeholder="이름을 입력하세요">
+	        <div class="modal-buttons">
+	            <button class="newNodeCancel" id="newRootCancel">취소</button>
+	            <button class="newNodeOK" id="newRootOK">생성</button>
+	        </div>
+        </div>
+    </div>
+	
 	<div id="body">
 		<div id="left-bar-container"></div>
 		<div id="contextMenu">
 		    <p class="menu-item" data-action="newFolder">새 폴더</p>
 		    <p class="menu-item" data-action="newFile">새 파일</p>
-		    <p class="menu-item" data-action="rename">이름 변경</p>
 		    <p class="menu-item" data-action="delete">삭제</p>
 		</div>
 		<div id="main">
-			<div id="open_files"></div>
-			<div id=content></div>
+			<div id=contentBox></div>
 		</div>
 	</div>
 	
-	<div id="newFolderModal" class="modal">
+	<div id="newNodeModal" class="modal">
     	<div class="modal-content">
-	        <h3>새 폴더 만들기</h3>
-	        <input type="text" id="newFolderName" placeholder="폴더 이름을 입력하세요">
+	        <h3 id="newNodeModalTitle">새 폴더 만들기</h3>
+	        <input type="text" id="newNodeName" placeholder="이름을 입력하세요">
 	        <div class="modal-buttons">
-	            <button id="newFolderCancel">취소</button>
-	            <button id="newFolderOK">생성</button>
+	            <button class="newNodeCancel" id="newNodeCancel">취소</button>
+	            <button class="newNodeOK" id="newNodeOK">생성</button>
 	        </div>
         </div>
     </div>

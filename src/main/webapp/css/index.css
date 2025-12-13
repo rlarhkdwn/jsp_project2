@@ -92,6 +92,30 @@ body{
     background: #f3f3f3;
 }
 
+#main{
+	position: absolute;
+	top: 0px;
+	bottom: 0px;
+	left: 305px;
+	right: 0px;
+}
+
+#contentBox {
+    white-space: pre-wrap; /* 연속 공백, 탭, 들여쓰기 등 표현 */
+    height: 100%;
+    width: 100%;
+}
+
+
+#contentArea {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 3px;
+    border: none;
+    outline: none;  
+}
+
 .modal {
     display: none;
     position: fixed;

@@ -13,6 +13,12 @@ public class Nodes {
 
     public Nodes() {}
 
+    // root 생성용
+    public Nodes(String name) {
+        this.name = name;
+        this.type = Type.FOLDER;
+    }
+    
     // folder 생성용
     public Nodes(int parentId, String name) {
         this.parentId = parentId;
